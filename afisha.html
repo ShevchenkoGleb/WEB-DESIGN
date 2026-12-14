@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Афиша — Независимый театр «КОНТЕКСТ»</title>
+  <meta name="description" content="Репертуарная афиша независимого театра КОНТЕКСТ на октябрь, ноябрь и декабрь 2026 года. Расписание спектаклей, даты, сцены и билеты.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="afisha.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <a href="index.html" class="header__logo" aria-label="Театр КОНТЕКСТ — на Главную страницу">
+        <img src="img/logo.png" alt="Логотип театра КОНТЕКСТ" class="header__logo-img">
+      </a>
+      <nav class="header__nav" aria-label="Основная навигация">
+        <a href="afisha.html" class="header__nav-link header__nav-link--active" aria-current="page">Афиша</a>
+        <a href="index.html#repertoire" class="header__nav-link">Спектакли</a>
+        <a href="about.html" class="header__nav-link">О театре</a>
+        <a href="#footer" class="header__nav-link">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a href="https://t.me/kontext_theatre" target="_blank" rel="noopener noreferrer" class="header__tg-link" aria-label="Наш Telegram-канал">
+          <img src="img/tg-icon.png" alt="Telegram" class="header__tg-icon">
+        </a>
+        <a href="#afisha-controls" class="btn btn--primary btn--header">Купить билет</a>
+      </div>
+    </div>
+  </header>
+  <main class="main">
+    <section class="section afisha" aria-labelledby="afisha-heading">
+      <div class="container afisha__container">
+        <header class="afisha__header">
+          <h1 id="afisha-heading" class="afisha__title">АФИША</h1>
+        </header>
+        <div class="afisha__controls" id="afisha-controls">
+          <div class="afisha__months" role="group" aria-label="Выбор месяца">
+            <button type="button" class="afisha__month-btn" aria-pressed="true" data-month="october">
+              Октябрь
+            </button>
+            <button type="button" class="afisha__month-btn" aria-pressed="false" data-month="november">
+              Ноябрь
+            </button>
+            <button type="button" class="afisha__month-btn" aria-pressed="false" data-month="december">
+              Декабрь
+            </button>
+          </div>
+          <div class="afisha__filters" role="group" aria-label="Фильтры афиши">
+            <div class="afisha__select-wrapper">
+              <select class="afisha__select" id="filter-genre" aria-label="Фильтр по жанру">
+                <option value="" disabled selected hidden>Жанр</option>
+                <option value="all">Все жанры</option>
+                <option value="plastic">Пластическая драма</option>
+                <option value="sound">Саунд-драма</option>
+                <option value="concept">Концептуальный перформанс</option>
+                <option value="postdramatic">Постдраматический театр</option>
+                <option value="audiovisual">Аудиовизуальный перформанс</option>
+              </select>
+            </div>
+            <div class="afisha__select-wrapper">
+              <select class="afisha__select" id="filter-format" aria-label="Фильтр по формату">
+                <option value="" disabled selected hidden>Формат</option>
+                <option value="all">Все форматы</option>
+                <option value="performance">Спектакль</option>
+                <option value="action">Перформанс</option>
+              </select>
+            </div>
+            <div class="afisha__select-wrapper">
+              <select class="afisha__select" id="filter-stage" aria-label="Фильтр по сцене">
+                <option value="" disabled selected hidden>Сцена</option>
+                <option value="all">Все сцены</option>
+                <option value="main">Основная сцена</option>
+                <option value="small">Малая сцена</option>
+                <option value="experimental">Экспериментальная</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="afisha__filter-actions" id="afisha-filter-actions" hidden>
+          <button type="button" class="afisha__reset" id="reset-filters">Сбросить фильтры</button>
+        </div>
+        <div class="afisha__grid" id="afisha-grid" role="region" aria-label="Список спектаклей">
+          <article class="afisha-card" data-genre="plastic" data-format="performance" data-stage="main" data-month="october">
+            <div class="afisha-card__badge">19 октября, 19:30</div>
+            <div class="afisha-card__poster">
+              <img src="img/repertoire-1.png" alt="Спектакль Гамлет. Машина" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Гамлет. Машина</h2>
+              <p class="afisha-card__meta">Пластическая драма / 18+</p>
+            </div>
+          </article>
+          <article class="afisha-card" data-genre="plastic" data-format="performance" data-stage="main" data-month="october">
+            <div class="afisha-card__badge">20 октября, 16:00</div>
+            <div class="afisha-card__poster">
+              <img src="img/afisha-2.jpg" alt="Спектакль Хорошо, что я такой" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Хорошо, что я такой</h2>
+              <p class="afisha-card__meta">Пластическая драма / 18+</p>
+            </div>
+          </article>
+          <article class="afisha-card" data-genre="sound" data-format="performance" data-stage="small" data-month="october">
+            <div class="afisha-card__badge">21 октября, 18:00</div>
+            <div class="afisha-card__poster">
+              <img src="img/repertoire-2.png" alt="Спектакль Черная пурга" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Черная пурга</h2>
+              <p class="afisha-card__meta">Саунд-драма / 16+</p>
+            </div>
+          </article>
+          <article class="afisha-card" data-genre="concept" data-format="action" data-stage="experimental" data-month="october">
+            <div class="afisha-card__badge">22 октября, 18:00</div>
+            <div class="afisha-card__poster">
+              <img src="img/repertoire-3.png" alt="Спектакль Норма" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Норма</h2>
+              <p class="afisha-card__meta">Концептуальный перформанс / 18+</p>
+            </div>
+          </article>
+          <article class="afisha-card" data-genre="postdramatic" data-format="performance" data-stage="main" data-month="october">
+            <div class="afisha-card__badge">23 октября, 19:00</div>
+            <div class="afisha-card__poster">
+              <img src="img/afisha-5.jpg" alt="Спектакль Антигона. Редукция" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Антигона. Редукция</h2>
+              <p class="afisha-card__meta">Постдраматический театр / 18+</p>
+            </div>
+          </article>
+          <article class="afisha-card" data-genre="audiovisual" data-format="action" data-stage="small" data-month="october">
+            <div class="afisha-card__badge">24 октября, 20:00</div>
+            <div class="afisha-card__poster">
+              <img src="img/afisha-6.jpg" alt="Спектакль Солярис. Изоляция" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Солярис. Изоляция</h2>
+              <p class="afisha-card__meta">Аудиовизуальный перформанс / 16+</p>
+            </div>
+          </article>
+          <article class="afisha-card afisha-card--extra" data-genre="plastic" data-format="performance" data-stage="main" data-month="october" hidden>
+            <div class="afisha-card__badge">26 октября, 19:30</div>
+            <div class="afisha-card__poster">
+              <img src="img/repertoire-1.png" alt="Спектакль Гамлет. Машина" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Гамлет. Машина</h2>
+              <p class="afisha-card__meta">Пластическая драма / 18+</p>
+            </div>
+          </article>
+          <article class="afisha-card afisha-card--extra" data-genre="sound" data-format="performance" data-stage="small" data-month="october" hidden>
+            <div class="afisha-card__badge">28 октября, 18:00</div>
+            <div class="afisha-card__poster">
+              <img src="img/repertoire-2.png" alt="Спектакль Черная пурга" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Черная пурга</h2>
+              <p class="afisha-card__meta">Саунд-драма / 16+</p>
+            </div>
+          </article>
+          <article class="afisha-card afisha-card--extra" data-genre="concept" data-format="action" data-stage="experimental" data-month="october" hidden>
+            <div class="afisha-card__badge">30 октября, 20:00</div>
+            <div class="afisha-card__poster">
+              <img src="img/repertoire-3.png" alt="Спектакль Норма" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Норма</h2>
+              <p class="afisha-card__meta">Концептуальный перформанс / 18+</p>
+            </div>
+          </article>
+          <article class="afisha-card" data-genre="plastic" data-format="performance" data-stage="main" data-month="november" hidden>
+            <div class="afisha-card__badge">6 ноября, 19:00</div>
+            <div class="afisha-card__poster">
+              <img src="img/repertoire-1.png" alt="Спектакль Гамлет. Машина" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Гамлет. Машина</h2>
+              <p class="afisha-card__meta">Пластическая драма / 18+</p>
+            </div>
+          </article>
+          <article class="afisha-card" data-genre="sound" data-format="performance" data-stage="small" data-month="november" hidden>
+            <div class="afisha-card__badge">12 ноября, 19:30</div>
+            <div class="afisha-card__poster">
+              <img src="img/repertoire-2.png" alt="Спектакль Черная пурга" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Черная пурга</h2>
+              <p class="afisha-card__meta">Саунд-драма / 16+</p>
+            </div>
+          </article>
+          <article class="afisha-card" data-genre="concept" data-format="action" data-stage="experimental" data-month="november" hidden>
+            <div class="afisha-card__badge">20 ноября, 20:00</div>
+            <div class="afisha-card__poster">
+              <img src="img/repertoire-3.png" alt="Спектакль Норма" class="afisha-card__img" loading="eager">
+            </div>
+            <div class="afisha-card__info">
+              <h2 class="afisha-card__title">Норма</h2>
+              <p class="afisha-card__meta">Концептуальный перформанс / 18+</p>
+            </div>
+          </article>
+        </div>
+        <p class="afisha__status" id="afisha-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div class="afisha__empty" id="afisha-empty" hidden>
+          <p class="afisha__empty-text">На этот месяц спектаклей не запланировано</p>
+        </div>
+        <div class="afisha__more-wrap" id="afisha-more-wrap">
+          <button type="button" class="btn afisha__more-btn" id="btn-load-more">
+            Показать еще
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="footer" class="footer">
+    <div class="container footer__container">
+      <div class="footer__top">
+        <a href="index.html" class="footer__logo" aria-label="Театр КОНТЕКСТ — на Главную страницу">
+          <img src="img/logo.png" alt="КОНТЕКСТ" class="footer__logo-img">
+        </a>
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="afisha.html" class="footer__nav-link footer__nav-link--active" aria-current="page">Афиша</a>
+          <a href="index.html#repertoire" class="footer__nav-link">Спектакли</a>
+          <a href="about.html" class="footer__nav-link">О театре</a>
+          <a href="#footer" class="footer__nav-link">Контакты</a>
+        </nav>
+        <h3 class="footer__contacts-title">Связь с нами</h3>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__legal">
+          <p class="footer__copyright">© 2026 Независимый театр</p>
+          <div class="footer__legal-links">
+            <a href="#" class="footer__legal-link">Политика конфиденциальности</a>
+            <a href="#" class="footer__legal-link">Правила возврата билетов</a>
+          </div>
+        </div>
+        <div class="footer__contacts">
+          <ul class="footer__contacts-list">
+            <li><a href="tel:+78120000000" class="footer__contact-item">Номер телефона</a></li>
+            <li><a href="mailto:info@kontext-theatre.ru" class="footer__contact-item">Email</a></li>
+            <li><a href="https://t.me/kontext_theatre" target="_blank" rel="noopener noreferrer" class="footer__contact-item">Telegram</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- варики Telegram из UI-кита меняют оранжевый цвет, сохраняя контур -->
+  <svg class="afisha__icon-filters" width="0" height="0" aria-hidden="true">
+    <filter id="telegram-hover" color-interpolation-filters="sRGB">
+      <feColorMatrix values="1 0 0 0 0  .121212 .878788 0 0 0  .151515 -.151515 1 0 0  0 0 0 1 0"/>
+    </filter>
+    <filter id="telegram-active" color-interpolation-filters="sRGB">
+      <feColorMatrix values=".763636 .236364 0 0 0  -.163636 1.163636 0 0 0  -.187879 .187879 1 0 0  0 0 0 1 0"/>
+    </filter>
+  </svg>
+  <script src="afisha.js"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О театре — КОНТЕКСТ</title>
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="about.css">
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container-fluid page-container" aria-label="Основная навигация">
+      <a class="navbar-brand col-lg-3 m-0" href="index.html" aria-label="КОНТЕКСТ — главная">
+        <img src="img/logo-afisha.png" width="135" height="27" alt="КОНТЕКСТ">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu"
+              aria-controls="main-menu" aria-expanded="false" aria-label="Основное меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="main-menu">
+        <ul class="navbar-nav site-nav col-lg-8 justify-content-lg-center py-3 py-lg-0">
+          <li><a class="nav-link" href="afisha.html">Афиша</a></li>
+          <li><a class="nav-link" href="index.html#repertoire">Спектакли</a></li>
+          <li><a class="nav-link active" href="about.html" aria-current="page">О театре</a></li>
+          <li><a class="nav-link" href="#contacts">Контакты</a></li>
+        </ul>
+        <div class="header-actions col-lg-4 d-flex align-items-center justify-content-lg-end pb-3 pb-lg-0">
+          <a class="telegram-link" href="https://t.me/kontext_theatre" aria-label="Театр в Telegram">
+            <img src="img/about/telegram.png" width="47" height="47" alt="">
+          </a>
+          <a class="btn ticket-button" href="afisha.html">Купить билет</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container-fluid page-container about">
+    <h1>О ТЕАТРЕ</h1>
+    <p class="about-intro">Наш театр — это пространство для независимых экспериментов. Мы стираем границы между классикой и современным перформансом...</p>
+
+    <section aria-labelledby="creators-title">
+      <h2 id="creators-title">Создатели</h2> 
+      <div class="row creators-row row-cols-1 row-cols-sm-2 row-cols-xl-4 gy-4">
+        <div class="col">
+          <figure>
+            <img class="w-100" src="img/about/ilya-voronov.webp" width="274" height="264" alt="Илья Воронов">
+            <figcaption><h3>Илья Воронов</h3><p>Режиссер-постановщик</p></figcaption>
+          </figure>
+        </div>
+        <div class="col">
+          <figure>
+            <img class="w-100" src="img/about/diana-sobol.webp" width="274" height="264" alt="Диана Соболь">
+            <figcaption><h3>Диана Соболь</h3><p>Хореограф</p></figcaption>
+          </figure>
+        </div>
+        <div class="col">
+          <figure>
+            <img class="w-100" src="img/about/artur-smolin.webp" width="274" height="264" alt="Артур Смолин">
+            <figcaption><h3>Артур Смолин</h3><p>Актер</p></figcaption>
+          </figure>
+        </div>
+        <div class="col">
+          <figure>
+            <img class="w-100" src="img/about/alisa-mironova.webp" width="274" height="264" alt="Алиса Миронова">
+            <figcaption><h3>Алиса Миронова</h3><p>Ведущая актриса</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="halls-title">
+      <h2 id="halls-title">Залы и интерьеры</h2>
+      <div class="row hall-row row-cols-1 row-cols-md-2 gy-4">
+        <div class="col">
+          <figure>
+            <img class="w-100" src="img/about/main-stage.webp" width="670" height="486" alt="Освещённая сцена перед рядами зрительских кресел">
+            <figcaption class="hall-name">Главная сцена</figcaption>
+          </figure>
+        </div>
+        <div class="col">
+          <figure>
+            <img class="w-100" src="img/about/small-hall.webp" width="670" height="486" alt="Камерный зал с местами для зрителей вокруг сцены">
+            <figcaption class="hall-name">Малый зал</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title">Частые вопросы</h2>
+      <div class="accordion accordion-flush faq" id="faq">
+        <div class="accordion-item">
+          <h3 class="accordion-header"> 
+            <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#buffet" aria-expanded="false" aria-controls="buffet">Есть ли в театре буфет?</button>
+          </h3>
+          <div class="accordion-collapse collapse" id="buffet" data-bs-parent="#faq">
+            <div class="accordion-body">Да, наш буфет открывается за час до спектакля.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#schedule" aria-expanded="false" aria-controls="schedule">Где посмотреть расписание спектаклей?</button>
+          </h3>
+          <div class="accordion-collapse collapse" id="schedule" data-bs-parent="#faq">
+            <div class="accordion-body">Откройте <a href="afisha.html">афишу</a> и выберите месяц. На карточке каждого показа указаны дата и время начала.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#stage" aria-expanded="false" aria-controls="stage">Как найти показы на нужной сцене?</button>
+          </h3>
+          <div class="accordion-collapse collapse" id="stage" data-bs-parent="#faq">
+            <div class="accordion-body">В афише откройте фильтр «Сцена» и выберите площадку. В списке останутся показы на этой сцене за выбранный месяц.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#age" aria-expanded="false" aria-controls="age">Где узнать возрастное ограничение?</button>
+          </h3>
+          <div class="accordion-collapse collapse" id="age" data-bs-parent="#faq">
+            <div class="accordion-body">Возраст указан в карточке спектакля рядом с жанром. Например, у «Черной пурги» стоит отметка 16+.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container-fluid page-container">
+      <div class="row gy-4">
+        <div class="col-12 col-lg-3">
+          <a class="footer-brand" href="index.html" aria-label="КОНТЕКСТ — главная"><img src="img/logo-afisha.png" width="167" alt="КОНТЕКСТ"></a>
+          <p class="footer-details">© 2026 Независимый театр</p>
+          <ul class="list-unstyled footer-details-list">
+            <li><a href="mailto:info@kontext-theatre.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B8%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8" aria-label="Запросить политику конфиденциальности по электронной почте">Политика конфиденциальности</a></li>
+            <li><a href="mailto:info@kontext-theatre.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%20%D0%B2%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%82%D0%B0%20%D0%B1%D0%B8%D0%BB%D0%B5%D1%82%D0%BE%D0%B2" aria-label="Запросить правила возврата билетов по электронной почте">Правила возврата билетов</a></li>
+          </ul>
+        </div>
+        <nav class="col-12 col-lg-6" aria-label="Навигация в подвале">
+          <ul class="nav site-nav justify-content-lg-center">
+            <li><a class="nav-link" href="afisha.html">Афиша</a></li>
+            <li><a class="nav-link" href="index.html#repertoire">Спектакли</a></li>
+            <li><a class="nav-link active" href="about.html" aria-current="page">О театре</a></li>
+            <li><a class="nav-link" href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="col-12 col-lg-3 text-lg-end">
+          <h2>Связь с нами</h2>
+          <ul class="list-unstyled footer-details footer-details-list">
+            <li><a href="tel:+78120000000">Номер телефона</a></li>
+            <li><a href="mailto:info@kontext-theatre.ru">Email</a></li>
+            <li><a href="https://t.me/kontext_theatre">Telegram</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КОНТЕКСТ — Независимый театр</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="header__logo" aria-label="Театр КОНТЕКСТ - Главная">
+        <img src="img/logo.png" alt="КОНТЕКСТ" class="header__logo-img">
+      </a>
+
+      <nav class="header__nav" aria-label="Основная навигация">
+        <a href="afisha.html" class="header__nav-link">Афиша</a>
+        <a href="#repertoire" class="header__nav-link">Спектакли</a>
+        <a href="about.html" class="header__nav-link">О театре</a>
+        <a href="#contacts" class="header__nav-link">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="https://web.telegram.org/k/" target="_blank" rel="noopener noreferrer" class="header__tg-link" aria-label="Наш Telegram">
+          <img src="img/tg-icon.png" alt="Telegram" class="header__tg-icon">
+        </a>
+        <a href="afisha.html" class="btn btn--primary btn--header">Купить билет</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="hero" aria-label="Главный баннер">
+      <div class="container hero__container">
+        <div class="hero__banner">
+          <img src="img/hero-banner.png" alt="Перформанс на сцене театра Контекст" class="hero__image">
+          <h1 class="hero__title">ПЕРФОРМАНС</h1>
+        </div>
+      </div>
+    </section>
+
+    <section id="repertoire" class="section repertoire" aria-label="Репертуар">
+      <div class="container">
+        <h2 class="section__title">Репертуар</h2>
+        <div class="repertoire__list">
+
+          <article class="repertoire-card">
+            <div class="repertoire-card__media">
+              <img src="img/repertoire-1.png" alt="Спектакль Гамлет. Машина" class="repertoire-card__image">
+            </div>
+            <h3 class="repertoire-card__title">Гамлет. Машина</h3>
+            <p class="repertoire-card__desc">Пластическая драма / 18+</p>
+          </article>
+
+          <article class="repertoire-card">
+            <div class="repertoire-card__media">
+              <img src="img/repertoire-2.png" alt="Спектакль Черная пурга" class="repertoire-card__image">
+            </div>
+            <h3 class="repertoire-card__title">Черная пурга</h3>
+            <p class="repertoire-card__desc">Саунд-драма / 16+</p>
+          </article>
+
+          <article class="repertoire-card">
+            <div class="repertoire-card__media">
+              <img src="img/repertoire-3.png" alt="Спектакль Норма" class="repertoire-card__image">
+            </div>
+            <h3 class="repertoire-card__title">Норма</h3>
+            <p class="repertoire-card__desc">Концептуальный перформанс / 18+</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="schedule" aria-label="Афиша на неделю">
+      <div class="schedule__fullwidth">
+        <div class="container schedule__container">
+          <div class="schedule__inner">
+            <h2 class="section__title schedule__title">Афиша на неделю</h2>
+
+            <div class="schedule__table">
+
+              <div class="schedule__row">
+                <span class="schedule__date">15 Октября</span>
+                <span class="schedule__time">18:00</span>
+                <span class="schedule__play">Гамлет. Машина</span>
+                <div class="schedule__action">
+                  <a href="#tickets" class="btn btn--primary btn--ticket">Билеты</a>
+                </div>
+              </div>
+
+              <!-- Строка 2 -->
+              <div class="schedule__row">
+                <span class="schedule__date">16 Октября</span>
+                <span class="schedule__time">19:00</span>
+                <span class="schedule__play">Хорошо, что я такой</span>
+                <div class="schedule__action">
+                  <a href="#tickets" class="btn btn--primary btn--ticket">Билеты</a>
+                </div>
+              </div>
+
+              <!-- Строка 3 -->
+              <div class="schedule__row">
+                <span class="schedule__date">17 Октября</span>
+                <span class="schedule__time">18:30</span>
+                <span class="schedule__play">Черная пурга</span>
+                <div class="schedule__action">
+                  <a href="#tickets" class="btn btn--primary btn--ticket">Билеты</a>
+                </div>
+              </div>
+
+              <!-- Строка 4 -->
+              <div class="schedule__row">
+                <span class="schedule__date">18 Октября</span>
+                <span class="schedule__time">19:30</span>
+                <span class="schedule__play">Норма</span>
+                <div class="schedule__action">
+                  <a href="#tickets" class="btn btn--primary btn--ticket">Билеты</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section team" aria-label="Команда театра">
+      <div class="container">
+        <h2 class="section__title">Команда</h2>
+        <div class="team__list">
+
+          <!-- Марк Тихонов -->
+          <article class="team-card">
+            <div class="team-card__media">
+              <img src="img/team-1.png" alt="Марк Тихонов" class="team-card__image">
+            </div>
+            <h3 class="team-card__name">Марк Тихонов</h3>
+            <p class="team-card__role">Режиссер-постановщик</p>
+          </article>
+
+          <!-- Алиса Миронова -->
+          <article class="team-card">
+            <div class="team-card__media">
+              <img src="img/team-2.png" alt="Алиса Миронова" class="team-card__image">
+            </div>
+            <h3 class="team-card__name">Алиса Миронова</h3>
+            <p class="team-card__role">Ведущая актриса</p>
+          </article>
+
+          <!-- Денис Рубцов -->
+          <article class="team-card">
+            <div class="team-card__media">
+              <img src="img/team-3.png" alt="Денис Рубцов" class="team-card__image">
+            </div>
+            <h3 class="team-card__name">Денис Рубцов</h3>
+            <p class="team-card__role">Хореограф</p>
+          </article>
+
+          <!-- Ева Штерн -->
+          <article class="team-card">
+            <div class="team-card__media">
+              <img src="img/team-4.png" alt="Ева Штерн" class="team-card__image">
+            </div>
+            <h3 class="team-card__name">Ева Штерн</h3>
+            <p class="team-card__role">Художник по свету</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section subscribe" aria-label="Подписка на новости">
+      <div class="container">
+        <h2 class="section__title">Подписка</h2>
+        <form class="subscribe__form" id="subscribeForm" novalidate>
+          
+          <!-- Обертка поля ввода email со всеми 4 состояниями -->
+          <div class="subscribe__field-container">
+            <input 
+              type="email" 
+              id="subscribeEmail" 
+              name="email" 
+              class="subscribe__input" 
+              placeholder="Ваш e-mail..." 
+              autocomplete="email"
+              aria-label="Ваш e-mail"
+              aria-describedby="emailError"
+              aria-invalid="false"
+            >
+            <div id="emailError" class="subscribe__error-msg" aria-live="polite">Неверный формат email</div>
+          </div>
+
+          <div class="subscribe__action-container">
+            <button type="submit" id="subscribeBtn" class="btn btn--primary btn--subscribe">Подписаться</button>
+            <div id="subscribeToast" class="subscribe__toast" role="status" aria-live="polite">
+              Вы подписаны
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer id="contacts" class="footer">
+    <div class="container footer__container">
+
+      <div class="footer__top">
+        <a href="#" class="footer__logo" aria-label="Театр КОНТЕКСТ - Главная">
+          <img src="img/logo.png" alt="КОНТЕКСТ" class="footer__logo-img">
+        </a>
+
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="afisha.html" class="footer__nav-link">Афиша</a>
+          <a href="#repertoire" class="footer__nav-link">Спектакли</a>
+          <a href="about.html" class="footer__nav-link">О театре</a>
+          <a href="#contacts" class="footer__nav-link">Контакты</a>
+        </nav>
+
+        <h3 class="footer__contacts-title">Связь с нами</h3>
+      </div>
+
+
+      <div class="footer__bottom">
+        <div class="footer__legal">
+          <p class="footer__copyright">© 2026 Независимый театр</p>
+          <div class="footer__legal-links">
+            <a href="#" class="footer__legal-link">Политика конфиденциальности</a>
+            <a href="#" class="footer__legal-link">Правила возврата билетов</a>
+          </div>
+        </div>
+
+        <div class="footer__contacts">
+          <ul class="footer__contacts-list">
+            <li><a href="tel:+78120000000" class="footer__contact-item">Номер телефона</a></li>
+            <li><a href="mailto:info@kontext-theatre.ru" class="footer__contact-item">Email</a></li>
+            <li><a href="https://t.me/kontext_theatre" target="_blank" rel="noopener noreferrer" class="footer__contact-item">Telegram</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
+

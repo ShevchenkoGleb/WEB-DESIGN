@@ -1,0 +1,537 @@
+
+
+@font-face {
+  font-family: "Inter Afisha";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/Inter-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter Afisha";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/Inter-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter Afisha";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/Inter-Bold.woff2") format("woff2");
+}
+
+/* Палитра и размеры общих элементов сайта. */
+
+:root {
+  --color-bg: #ffffff;
+  --color-primary: #000000;
+  --color-secondary: #8c8c8c;
+  --color-borders: #e0e0e0;
+  --color-accent: #ff5a1f;
+  --color-accent-hover: #ff6e38;
+  --color-accent-active: #d83f00;
+  --color-empty-text: #797575;
+  --container-max-width: 1360px;
+  --grid-gap: 24px;
+  --nav-gap: clamp(14px, 1.25vw, 24px);
+  --nav-font-size: clamp(18px, 1.25vw, 24px);
+  --font-main: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-main);
+  line-height: 1.2;
+  color: var(--color-primary);
+  background-color: var(--color-bg);
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.container {
+  width: min(var(--container-max-width), calc(100% - 32px));
+  margin-inline: auto;
+}
+
+
+.header,
+.footer {
+  background-color: var(--color-borders);
+}
+
+.header__container,
+.footer__top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), max-content));
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px var(--grid-gap);
+}
+
+.header__container {
+  min-height: 77px;
+  padding-block: 12px;
+}
+
+.header__logo,
+.footer__logo {
+  justify-self: start;
+}
+
+.header__logo-img {
+  width: 136px;
+}
+
+.header__nav,
+.footer__nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 4.55em), max-content));
+  justify-content: center;
+  align-items: center;
+  gap: var(--nav-gap);
+  width: calc(19.6em + 3 * var(--nav-gap));
+  max-width: 100%;
+  font-size: var(--nav-font-size);
+  font-weight: 700;
+}
+
+.header__nav-link,
+.footer__nav-link {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.header__nav-link,
+.footer__nav-link,
+.footer__legal-link,
+.footer__contact-item {
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.header__nav-link--active,
+.footer__nav-link--active,
+.header__nav-link:hover,
+.footer__nav-link:hover,
+.footer__legal-link:hover,
+.footer__contact-item:hover {
+  color: var(--color-accent);
+}
+
+.header__nav-link:hover,
+.footer__nav-link:hover,
+.footer__legal-link:hover,
+.footer__contact-item:hover {
+  opacity: 0.85;
+}
+
+.header__nav-link:active,
+.footer__nav-link:active,
+.footer__legal-link:active,
+.footer__contact-item:active {
+  color: var(--color-accent);
+  opacity: 1;
+}
+
+.header__actions {
+  display: grid;
+  grid-template-columns: auto minmax(0, max-content);
+  justify-content: end;
+  align-items: center;
+  gap: 16px;
+}
+
+.header__tg-link {
+  display: grid;
+  place-items: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.header__tg-link:hover {
+  transform: scale(1.08);
+  opacity: 0.9;
+}
+
+.afisha__icon-filters {
+  position: absolute;
+}
+
+.header__tg-link:hover .header__tg-icon {
+  filter: url("#telegram-hover");
+}
+
+.header__tg-link:active .header__tg-icon {
+  filter: url("#telegram-active");
+}
+
+
+
+.btn {
+  display: inline-grid;
+  place-items: center;
+  border: 0;
+  border-radius: 5px;
+  font-family: inherit;
+  cursor: pointer;
+  user-select: none;
+}
+
+.btn--primary {
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn--primary:hover {
+  background-color: var(--color-accent-hover);
+  box-shadow: 0 4px 14px rgba(255, 90, 31, 0.3);
+}
+
+.btn--primary:active {
+  background-color: var(--color-accent-active);
+  transform: translateY(1px);
+}
+
+.btn--header {
+  min-height: 45px;
+  padding-inline: 22px;
+  font-size: clamp(16px, 1.2vw, 20px);
+  font-weight: 500;
+  text-align: center;
+}
+
+
+.afisha {
+  padding-block: 80px;
+  font-family: "Inter Afisha", Arial, sans-serif;
+}
+
+.afisha__container {
+  width: min(1128px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.afisha__header {
+  margin-bottom: 40px;
+}
+
+.afisha__title {
+  font-size: clamp(40px, 4.167vw, 80px);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+/* Месяцы и фильтры: переносятся, когда не хватает местаа */
+
+.afisha__controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.afisha__controls > *,
+.afisha-card {
+  min-width: 0;
+}
+
+.afisha__months {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 88px), max-content));
+  gap: 12px 24px;
+}
+
+.afisha__month-btn {
+  background: none;
+  border: 0;
+  padding: 8px 0;
+  color: var(--color-secondary);
+  font: inherit;
+  font-size: 24px;
+  line-height: 29px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.afisha__month-btn:hover {
+  color: var(--color-accent-hover);
+}
+
+.afisha__month-btn:active {
+  color: var(--color-accent);
+}
+
+.afisha__month-btn[aria-pressed="true"] {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.afisha__filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+  gap: 24px;
+}
+
+.afisha__select-wrapper {
+  display: grid;
+  min-width: 0;
+}
+
+.afisha__filter-actions {
+  display: grid;
+  justify-items: end;
+  margin-bottom: 16px;
+}
+
+.afisha__reset {
+  padding: 8px 0;
+  border: 0;
+  background: none;
+  color: var(--color-primary);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.afisha__reset:hover,
+.afisha__reset:active {
+  color: var(--color-accent-active);
+}
+
+.afisha__select {
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  height: 59px;
+  padding: 0 38px 0 12px;
+  border: 0;
+  border-radius: 5px;
+  background-color: var(--color-secondary);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 10'%3E%3Cpath d='M1 1L9 9L17 1' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position: right 14px center;
+  background-repeat: no-repeat;
+  background-size: 18px 10px;
+  color: var(--color-bg);
+  font: inherit;
+  font-size: clamp(18px, 1.25vw, 24px);
+  text-overflow: ellipsis;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.afisha__select:has(:where(option:checked:not([value=""]):not([value="all"]))) {
+  background-color: var(--color-primary);
+  font-size: clamp(14px, 1vw, 16px);
+}
+
+.afisha__select:hover {
+  opacity: 0.5;
+}
+
+.afisha__select option {
+  color: var(--color-primary);
+  background-color: var(--color-bg);
+  font-size: 16px;
+}
+
+.afisha__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 32px var(--grid-gap);
+  align-items: start;
+}
+
+.afisha-card {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+}
+
+.afisha-card__badge {
+  min-height: 25px;
+  padding: 3px 4px;
+  background: var(--color-borders);
+  text-align: center;
+  font-size: 16px;
+  line-height: 19px;
+  font-weight: 700;
+}
+
+.afisha-card__poster {
+  aspect-ratio: 4 / 5;
+  background: #d7d3d3;
+}
+
+.afisha-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.afisha-card__info {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding-top: 16px;
+}
+
+.afisha-card__title {
+  font-size: 24px;
+  line-height: 29px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.afisha-card__meta {
+  font-size: 16px;
+  line-height: 19px;
+  overflow-wrap: anywhere;
+}
+
+.afisha__more-wrap {
+  display: grid;
+  justify-items: center;
+  margin-top: 48px;
+}
+
+.afisha__more-btn {
+  width: min(100%, 360px);
+  min-height: 61px;
+  background-color: var(--color-secondary);
+  color: var(--color-bg);
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 500;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.afisha__more-btn:hover {
+  opacity: 0.85;
+}
+
+.afisha__more-btn:active {
+  background-color: var(--color-accent);
+  opacity: 1;
+}
+
+.afisha__empty {
+  padding-top: 100px;
+  text-align: center;
+}
+
+.afisha__empty-text {
+  font-size: clamp(24px, 2vw, 32px);
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--color-empty-text);
+}
+
+.afisha__status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  opacity: 0;
+  white-space: nowrap;
+}
+
+.footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  padding-block: clamp(32px, 2.3vw, 44px) clamp(36px, 2.6vw, 50px);
+}
+
+.footer__container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(24px, 2.1vw, 40px);
+}
+
+.footer__top {
+  gap: 20px 32px;
+}
+
+.footer__logo-img {
+  width: 168px;
+}
+
+.footer__contacts-title {
+  font-size: clamp(24px, 1.67vw, 32px);
+  text-align: right;
+}
+
+.footer__bottom {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  align-items: start;
+  gap: 24px 32px;
+}
+
+.footer__legal,
+.footer__legal-links,
+.footer__contacts-list {
+  display: grid;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+
+.footer__contacts-list {
+  padding: 0;
+  list-style: none;
+  text-align: right;
+}
+
+.footer__legal-link,
+.footer__contact-item {
+  color: var(--color-secondary);
+}

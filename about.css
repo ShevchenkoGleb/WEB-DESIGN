@@ -1,0 +1,326 @@
+@font-face {
+  font-family: Inter;
+  src: url("fonts/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter;
+  src: url("fonts/Inter-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter;
+  src: url("fonts/Inter-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --bs-body-font-family: Inter, Arial, sans-serif;
+  --bs-body-color: #000;
+  --accent: #ff5a1f;
+  --accent-pressed: #e6470d;
+  --secondary: #8c8c8c;
+  --surface: #e0e0e0;
+  --section-gap: clamp(40px, 5vw, 80px);
+}
+
+.page-container {
+  width: min(1360px, calc(100% - 32px));
+  padding-inline: 0;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #b53500;
+  outline-offset: 3px;
+}
+
+/* Шапка и сквозная навигация */
+.site-header,
+.site-footer {
+  background-color: var(--surface);
+}
+
+.navbar {
+  min-height: 77px;
+  --bs-navbar-toggler-border-color: #8c8c8c;
+}
+
+.navbar-brand img {
+  display: block;
+  width: 135.37px;
+}
+
+.header-actions {
+  gap: 25px;
+}
+
+.site-nav {
+  gap: 8px clamp(14px, 1.25vw, 24px);
+  --bs-navbar-nav-link-padding-x: 0;
+}
+
+.site-nav .nav-link {
+  padding: 0;
+  color: #000;
+  font-size: clamp(18px, 1.25vw, 24px);
+  font-weight: 700;
+  line-height: 1.21;
+}
+
+.site-nav .nav-link.active,
+.site-nav .nav-link:hover {
+  color: var(--accent);
+}
+
+.site-nav .nav-link:hover,
+.footer-details-list a:hover,
+.ticket-button:hover,
+.telegram-link:hover {
+  opacity: .85;
+}
+
+.site-nav .nav-link:active,
+.footer-details-list a:active {
+  color: var(--accent);
+  opacity: 1;
+}
+
+.ticket-button {
+  --bs-btn-color: white;
+  --bs-btn-bg: var(--accent);
+  --bs-btn-hover-color: white;
+  --bs-btn-hover-bg: var(--accent);
+  --bs-btn-active-color: white;
+  --bs-btn-active-bg: var(--accent-pressed);
+  --bs-btn-border-width: 0;
+  --bs-btn-border-radius: 5px;
+  width: 160px;
+  padding: 0;
+  line-height: 45px;
+  font-size: clamp(16px, 1.2vw, 20px);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.ticket-button:active,
+.telegram-link:active {
+  opacity: 1;
+}
+
+.telegram-link {
+  width: 45px;
+  height: 45px;
+}
+
+.telegram-link img {
+  display: block;
+  margin: -1px;
+}
+
+.telegram-link:active img {
+  content: url("img/about/telegram-active.png");
+}
+
+/* Фотографии и подписи масштабируются внутри колонок Bootstrap. */
+.about {
+  padding-block: var(--section-gap);
+}
+
+.about h1 {
+  margin: 0 0 clamp(24px, 2.2vw, 40px);
+  font-size: clamp(44px, 5vw, 80px);
+  font-weight: 700;
+  line-height: 1.215;
+}
+
+.about-intro {
+  max-width: 720px;
+  margin: 0;
+  font-size: clamp(18px, 1.5vw, 24px);
+  font-weight: 500;
+  line-height: 1.42;
+}
+
+.about section {
+  margin-top: var(--section-gap);
+}
+
+.about h2 {
+  margin: 0 0 clamp(16px, 1.4vw, 24px);
+  font-size: clamp(32px, 3.2vw, 48px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.about figure,
+.about figcaption p {
+  margin: 0;
+}
+
+.about figure img {
+  display: block;
+  height: auto;
+}
+
+.about figcaption {
+  margin-top: 12px;
+}
+
+.about figcaption p {
+  line-height: 1.25;
+}
+
+.about figcaption h3 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.creators-row {
+  --bs-gutter-x: clamp(16px, calc(100vw - 1360px), 88px);
+}
+
+.hall-row {
+  --bs-gutter-x: 20px;
+}
+
+.about .hall-name {
+  margin-top: 16px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.faq {
+  max-width: 785px;
+  margin-top: clamp(24px, 2.2vw, 38px);
+  --bs-accordion-active-color: #000;
+  --bs-accordion-bg: transparent;
+  --bs-accordion-btn-bg: transparent;
+  --bs-accordion-active-bg: transparent;
+  --bs-accordion-btn-focus-box-shadow: none;
+}
+
+.faq.accordion-flush > .accordion-item {
+  position: relative;
+  border: 0;
+  padding: 2px 0 32px;
+}
+
+.faq .accordion-item::before,
+.faq::after {
+  content: "";
+  display: block;
+  height: 5px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 785 5' preserveAspectRatio='none'%3E%3Cpath d='M0 1L785 4' stroke='%237b7777' stroke-width='2'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+.faq .accordion-item::before {
+  position: absolute;
+  inset: 0 0 auto;
+}
+
+.faq .accordion-item:first-child::before {
+  height: 2px;
+  background: #7b7777;
+}
+
+.faq .accordion-button {
+  min-height: 60px;
+  padding: 20px clamp(12px, 2.25vw, 43px) 11px 0;
+  gap: 16px;
+  font-size: clamp(17px, 1.2vw, 20px);
+  line-height: 29px;
+  box-shadow: none;
+}
+
+.faq .accordion-button:focus-visible {
+  outline: 2px solid #b53500;
+  outline-offset: -2px;
+}
+
+.faq .accordion-button::after {
+  width: 12px;
+  height: 12px;
+  background: linear-gradient(var(--secondary), var(--secondary)) center / 100% 2px no-repeat,
+              linear-gradient(var(--secondary), var(--secondary)) center / 2px 100% no-repeat;
+  transform: none;
+}
+
+.faq .accordion-button:not(.collapsed)::after {
+  background: linear-gradient(var(--secondary), var(--secondary)) center / 100% 2px no-repeat;
+}
+
+.faq a {
+  color: #b53500;
+}
+
+.faq .accordion-body {
+  max-width: 576px;
+  padding: 0;
+  color: var(--secondary);
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.site-footer {
+  min-height: 240px;
+  padding-block: 44px 48px;
+}
+
+.footer-brand {
+  display: block;
+  width: fit-content;
+}
+
+.footer-brand img {
+  display: block;
+  width: 167.08px;
+  height: auto;
+}
+
+.site-footer h2 {
+  margin: 0;
+  font-size: clamp(24px, 2vw, 32px);
+  font-weight: 700;
+  line-height: 1.22;
+}
+
+.site-footer .site-nav {
+  padding-top: 5px;
+}
+
+.footer-details {
+  margin: 32px 0 12px;
+  line-height: 1.2;
+}
+
+.footer-details-list {
+  margin-bottom: 0;
+  color: var(--secondary);
+  line-height: 1.2;
+}
+
+.site-footer h2 + .footer-details-list {
+  margin-top: 26px;
+}
+
+.footer-details-list li + li {
+  margin-top: 12px;
+}
+
+.footer-details-list a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-details-list a:hover {
+  color: var(--accent);
+}
